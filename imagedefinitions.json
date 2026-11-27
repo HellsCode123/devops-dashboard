@@ -1,0 +1,6 @@
+[
+  {
+    "name": "frontend",
+    "imageUri": "119826412565.dkr.ecr.ap-south-1.amazonaws.com/devops-test-app:latest"
+  }
+]
