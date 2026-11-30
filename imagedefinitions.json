@@ -1,6 +1,6 @@
 [
   {
-    "name": "devops-test-app",
+    "name": "Main",
     "imageUri": "119826412565.dkr.ecr.ap-south-1.amazonaws.com/devops-test-app:latest"
   }
 ]
